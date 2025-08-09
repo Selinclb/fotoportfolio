@@ -1,0 +1,1078 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Ana sayfa stilleri */
+.home-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-color: #000;
+    display: flex;
+    transition: opacity 0.5s ease;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.background-video.flipped {
+    transform: scaleX(-1);
+}
+
+.content {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    color: var(--secondary-color);
+    text-align: center;
+    padding-top: 20vh;
+    mix-blend-mode: difference;
+}
+
+.content h1 {
+    font-size: 5em;
+    margin-bottom: 1rem;
+    font-weight: 200;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.9;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+.content p {
+    font-size: 1.2em;
+    letter-spacing: 0.5em;
+    font-weight: 300;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+
+.second-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.5s ease;
+    overflow: hidden;
+}
+
+.second-section.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.section-content {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.about-left {
+    width: 25%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-right {
+    width: 75%;
+    height: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.second-p5 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    opacity: 0.3;
+}
+
+.about-right h2 {
+    font-size: 3em;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.about-right p {
+    font-size: 1.2em;
+    opacity: 0.8;
+    line-height: 1.6;
+}
+
+/* Navbar stilleri */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 15px 30px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.navbar a:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+/* Works sayfası ana container */
+.works-page {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* İçerik alanı */
+.works-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* Başlık */
+.works-title {
+    font-size: 3.5em;
+    font-weight: 200;
+    text-align: center;
+    letter-spacing: 0.3em;
+    margin-bottom: 5rem;
+    text-transform: uppercase;
+    color: #fff;
+    mix-blend-mode: difference;
+}
+.works-description {
+    margin: 0 auto 2rem auto;
+    max-width: 600px;
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    line-height: 1.6;
+    font-style: italic;
+}
+/* Grid layout */
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    max-width: 1400px;
+    width: 100%;
+}
+
+/* Kart stilleri */
+.work-card {
+    text-decoration: none;
+    color: #fff;
+    mix-blend-mode: difference;
+}
+
+/* Görsel container */
+.work-image {
+    width: 100%;
+    aspect-ratio: 4/4;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    box-sizing: border-box;
+}
+
+/* Görsel */
+.work-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    max-width: unset;
+    max-height: unset;
+}
+
+/* Kart bilgileri */
+.work-info {
+    text-align: center;
+}
+
+.work-info h2 {
+    font-size: 1.5em;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.1em;
+}
+
+.work-info p {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.7);
+    letter-spacing: 0.05em;
+}
+
+/* Responsive tasarım */
+@media (max-width: 1200px) {
+    .works-title {
+        font-size: 3em;
+        margin-bottom: 4rem;
+    }
+    
+    .works-grid {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .works-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .works-content {
+        padding: 2rem 1rem;
+    }
+
+    .works-title {
+        font-size: 2em;
+        margin-bottom: 3rem;
+    }
+
+    .works-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+.media-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.media-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease;
+    z-index: 2;
+}
+
+.media-nav:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.media-nav.prev {
+    left: 10px;
+}
+
+.media-nav.next {
+    right: 10px;
+}
+
+/* Toplar */
+.balls-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.ball {
+    position: absolute;
+    top: -150px;
+    background: radial-gradient(circle at 30% 30%, 
+        rgba(255, 255, 255, 0.95),
+        rgba(255, 255, 255, 0.8) 40%,
+        rgba(255, 255, 255, 0.4) 100%);
+    border-radius: 50%;
+    animation: fall 2.5s cubic-bezier(0.4, 0, 1, 1) forwards;
+    box-shadow: 
+        inset -5px -5px 20px rgba(0, 0, 0, 0.2),
+        inset 5px 5px 20px rgba(255, 255, 255, 0.9),
+        2px 2px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    will-change: transform;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0);
+        opacity: 0.95;
+    }
+    100% {
+        transform: translateY(calc(100vh + 150px));
+        opacity: 0.9;
+    }
+}
+
+.p5-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: #000;
+}
+
+.p5-container canvas {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+}
+
+/* About sayfası stilleri */
+.about-page {
+    background: #fff;
+    color: #000;
+}
+
+.about-content {
+    position: relative;
+    z-index: 1;
+    padding: 6rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-text {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 2rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.about-text h2 {
+    font-size: 3em;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+}
+
+.about-text p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+}
+
+.about-text p:last-child {
+    margin-bottom: 0;
+}
+
+.about-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.about-image-container {
+    position: relative;
+    width: 100%;
+    padding-bottom: 75%; /* 4:3 aspect ratio */
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: grayscale(100%);
+}
+
+.about-image:hover {
+    transform: scale(1.05);
+    filter: grayscale(0%);
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        padding: 4rem 1rem;
+    }
+
+    .about-text h2 {
+        font-size: 2em;
+    }
+
+    .about-text p {
+        font-size: 1em;
+    }
+
+    .about-images {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
+
+.category-page {
+    position: relative;
+    min-height: 100vh;
+    background: #000;
+    color: #fff;
+    padding: 80px 2rem;
+}
+
+.category-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.category-header h1 {
+    font-size: 3em;
+    font-weight: 200;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.category-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 1rem;
+}
+
+.work-item {
+    position: relative;
+    background: #111;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+}
+
+.work-media-wrapper {
+    position: relative;
+    width: 100%;
+    padding: 1rem;
+    background: #000;
+}
+
+.work-media-container {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.work-media {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.work-item:hover .work-media {
+    transform: scale(1.05);
+}
+
+.work-info {
+    padding: 1.5rem;
+    background: rgba(0, 0, 0, 0.8);
+    margin-top: auto;
+}
+
+.work-number {
+    font-size: 0.9em;
+    opacity: 0.7;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.work-title {
+    font-size: 1.4em;
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.work-description {
+    font-size: 1em;
+    opacity: 0.8;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.work-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.work-link:hover {
+    color: var(--extra-color);
+}
+
+@media (max-width: 768px) {
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-header h1 {
+        font-size: 2em;
+    }
+
+    .work-info {
+        padding: 1rem;
+    }
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-image {
+    max-width: 100%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.modal-close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2em;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.modal-close:hover {
+    color: var(--accent-color);
+}
+
+.work-media {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.work-media:hover {
+    transform: scale(1.02);
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    font-size: 1.2em;
+    color: var(--accent-color);
+    letter-spacing: 0.1em;
+}
+
+/* Fotoğraf Günlüğü Stilleri */
+.photo-journal {
+    position: relative;
+    min-height: 100vh;
+    background: #000;
+    color: #fff;
+    padding: 120px 2rem;
+}
+
+.journal-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 4rem;
+}
+
+.journal-header h1 {
+    font-size: 3.5em;
+    font-weight: 200;
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+}
+
+.journal-timeline {
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.journal-timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.journal-entry {
+    margin-bottom: 4rem;
+    position: relative;
+}
+
+.entry-date {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.entry-date .date {
+    font-size: 1.2em;
+    color: var(--accent-color);
+    letter-spacing: 0.1em;
+    margin-right: 1rem;
+}
+
+.entry-date .location {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.6);
+    letter-spacing: 0.05em;
+}
+
+.entry-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.entry-image {
+    position: relative;
+    width: 100%;
+    padding-bottom: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+    background: #111;
+    cursor: pointer;
+}
+
+.entry-image img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: grayscale(100%) brightness(0.9);
+}
+
+.entry-image:hover img {
+    transform: scale(1.05);
+    filter: grayscale(0%) brightness(1);
+}
+
+.entry-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.entry-image:hover .entry-overlay {
+    opacity: 1;
+}
+
+.view-details {
+    font-size: 1.1em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.entry-details {
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+}
+
+.entry-details h2 {
+    font-size: 1.8em;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.camera-info {
+    font-size: 0.9em;
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.1em;
+}
+
+.camera-info span {
+    margin: 0 0.5rem;
+}
+
+.entry-details p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+}
+
+.photo-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 2rem;
+    cursor: pointer;
+}
+
+.modal-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.modal-image-container {
+    width: 100%;
+    max-height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-image-container img {
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+}
+
+.modal-info {
+    text-align: center;
+    max-width: 800px;
+}
+
+.modal-info h2 {
+    font-size: 2.2em;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+.modal-meta {
+    margin-bottom: 2rem;
+}
+
+.modal-date, .modal-location {
+    font-size: 1.1em;
+    color: var(--accent-color);
+    margin: 0 1rem;
+    letter-spacing: 0.1em;
+}
+
+.modal-camera {
+    font-size: 1em;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 0.5rem;
+}
+
+.modal-description {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 300;
+}
+
+@media (max-width: 768px) {
+    .photo-journal {
+        padding: 80px 1rem;
+    }
+
+    .journal-header h1 {
+        font-size: 2.5em;
+    }
+
+    .journal-intro {
+        font-size: 1em;
+    }
+
+    .entry-content {
+        grid-template-columns: 1fr;
+    }
+
+    .entry-details {
+        padding: 1.5rem;
+    }
+
+    .entry-details h2 {
+        font-size: 1.5em;
+    }
+
+    .modal-info h2 {
+        font-size: 1.8em;
+    }
+}
+
+.contact-page {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+}
+
+.contact-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    padding: 2rem;
+    color: #000;
+}
+
+.contact-info {
+    flex: 1;
+    max-width: 400px;
+}
+
+.contact-info h1 {
+    font-size: 3.5em;
+    font-weight: 200;
+    margin-bottom: 3rem;
+    letter-spacing: 0.3em;
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-item h3 {
+    font-size: 1.2em;
+    font-weight: 300;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1em;
+}
+
+.contact-item p {
+    font-size: 1.1em;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-links a {
+    color: #000;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--accent-color);
+}
+
+.contact-form {
+    flex: 1;
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 1rem;
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    color: #000;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+button[type="submit"] {
+    padding: 1rem 2rem;
+    background: transparent;
+    border: 1px solid #000;
+    color: #000;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.1em;
+}
+
+button[type="submit"]:hover {
+    background: #000;
+    color: #fff;
+}
+
+@media (max-width: 1024px) {
+    .contact-content {
+        flex-direction: column;
+        gap: 3rem;
+        padding: 4rem 2rem;
+    }
+
+    .contact-info,
+    .contact-form {
+        max-width: 600px;
+        width: 100%;
+    }
+
+    .contact-info h1 {
+        font-size: 2.5em;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    .contact-details {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-content {
+        padding: 3rem 1rem;
+    }
+
+    .contact-info h1 {
+        font-size: 2em;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 0.8rem;
+    }
+}

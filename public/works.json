@@ -1,0 +1,93 @@
+{
+  "works": [
+    {
+      "id": 1,
+      "src": "/photo1.jpg",
+      "title": "Kadıköy'de Bir Öğleden Sonra",
+      "date": "15 Mart 2023",
+      "location": "Kadıköy, İstanbul",
+      "camera": "Pentax K1000",
+      "film": "Kodak Portra 400",
+      "description": "Kadıköy'ün dar sokaklarında yürürken karşılaştığım bu an, şehrin günlük yaşamının bir yansıması. Eski bir binanın duvarına çarpan güneş ışığı, sokaktaki insanların gölgelerini uzatıyordu. Bu fotoğrafı çekerken, şehrin bu bölgesinin bana hissettirdiği nostaljiyi yakalamaya çalıştım.",
+      "category": "fotograf"
+    },
+    {
+      "id": 2,
+      "src": "/photo2.jpg",
+      "title": "Doğal Işıkta Bir An",
+      "date": "22 Nisan 2023",
+      "location": "Moda, İstanbul",
+      "camera": "Leica M6",
+      "film": "Ilford HP5+",
+      "description": "Moda'daki bir kafede, arkadaşımın doğal ışıkta yakaladığım bu portresi. Pencereden süzülen ışık, yüzündeki ifadeyi daha da güçlendiriyor. Siyah-beyaz film kullanarak, anın duygusunu daha iyi yansıtmaya çalıştım.",
+      "category": "fotograf"
+    },
+    {
+      "id": 3,
+      "src": "/dijital1.jpg",
+      "title": "Spiral Merdiven",
+      "date": "2024",
+      "description": "Bir binanın spiral merdiveninde, yukarıdan süzülen ışıkla karşılaştım. Merdivenin kıvrımları arasında ilerlerken, her adımda geçmişe ve geleceğe dair düşüncelerim birbirine karıştı. O an, mimarinin içinde kaybolmanın ve ışığın rehberliğinde yol almanın huzurunu hissettim.",
+      "category": "dijital"
+    },
+    {
+      "id": 4,
+      "src": "/dijital2.jpg",
+      "title": "Çatlak Toprakta Yalnızlık",
+      "date": "2023",
+      "description": "Kurumuş toprakta uzanan bir beden... O an, doğanın sertliğiyle insanın kırılganlığı arasında bir bağ kurdum. Yalnızlık ve teslimiyet hissi, çatlakların arasında kaybolmuş gibi. Bu kareyi çekerken, içimdeki sessizliği ve huzursuzluğu fotoğrafa aktarmak istedim.",
+      "category": "dijital"
+    },
+    {
+      "id": 5,
+      "src": "/analog1.jpg",
+      "title": "Çimenler Üzerinde",
+      "date": "2022",
+      "description": "Bir parkta, yere yerleştirdiğim aynada beliren bir an... Doğanın içinde, kendi yansımamı ve varlığımı sorguladım. Çimenlerin arasında, aynadaki görüntüyle gerçeklik ve hayal arasındaki ince çizgide yürüdüm. Bu fotoğraf, kendimle baş başa kaldığım bir günün sessiz tanığı.",
+      "category": "analog"
+    },
+    {
+      "id": 6,
+      "src": "/analog2.jpg",
+      "title": "Trende Yansıma",
+      "date": "2021",
+      "description": "Bir tren istasyonunda, hızla geçen trenin camında beliren siluetler... Hareketin ve bekleyişin arasında, bir anlığına yakaladığım bu görüntü bana şehirdeki anonimliği ve geçiciliği hatırlattı. Herkes bir yerlere yetişmeye çalışırken, camın ardındaki yansımada kendi hikayemi aradım.",
+      "category": "analog"
+    },
+    {
+      "id": 7,
+      "src": "/photo3.jpg",
+      "title": "Taj Mahal",
+      "date": "2023",
+      "location": "Moda, İstanbul",
+      "camera": "Nikon F3",
+      "film": "Kodak Portra 400",
+      "description": "Agra’nın kalbinde, görkemli Taj Mahal’in önünde durduğum bu an, zamanın durduğu hissini uyandırdı. Kırmızı kemerli kapıdan içeri süzülen ışık, mermerin beyaz zarafetini daha da büyülü kılıyordu. Bu manzarayı seyrederken, tarih ve aşkın iç içe geçtiği bu yapının sessiz hikâyesini hissetmeye çalıştım.",
+      "category": "fotograf"
+    },
+    {
+      "id": 8,
+      "src": "/analog3.jpg",
+      "title": "Cafe'de Bir Gün",
+      "date": "2024",
+      "description": "Sıcak ışıkların altında, elinde menüyle sessizce oturan bu adam, kafenin huzurlu atmosferine karışmıştı. O anı, camın ardından yakaladım.",
+      "category": "analog"
+    },
+     {
+      "id": 9,
+      "src": "/analog4.jpg",
+      "title": "Gölde Sabah",
+      "date": "2024",
+      "description": "Sessiz gölün yüzeyinde hafif bir sis vardı, suya düşen kanat sesleri sabahın dinginliğini bozuyordu. Ördekler, gökyüzünde özgürce süzülürken, suya vuran yansımaları manzarayı bir tabloya dönüştürüyordu.",
+      "category": "analog"
+    },
+     {
+      "id": 10,
+      "src": "/dijital3.jpg",
+      "title": "Sahne",
+      "date": "2024",
+      "description": "Bir performans esnasında sanatçının duygusal ifadesini yakaladım. Işık ve gölgelerin dansı, sahnedeki anı daha da derinleştiriyordu.",
+      "category": "dijital"
+    }
+  ]
+}
